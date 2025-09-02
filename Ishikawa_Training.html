@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ferramenta da Qualidade: Ishikawa</title>
+<style>
+    body { font-family: Arial, sans-serif; background-color: #f4f6f8; margin: 0; padding: 0; color: #333; }
+    header { background-color: #005f73; color: #fff; padding: 20px; text-align: center; }
+    main { padding: 20px; max-width: 900px; margin: auto; }
+    h1, h2 { color: #0a9396; }
+    p { line-height: 1.6; }
+    ul { margin-left: 20px; }
+    .diagram-container { display: flex; justify-content: center; margin-top: 40px; }
+    .fishbone { position: relative; width: 700px; height: 350px; background: #fff; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); padding: 20px; }
+    .main-bone { position: absolute; top: 50%; left: 0; width: 100%; height: 4px; background: #0a9396; transform: translateY(-50%); }
+    .branch { position: absolute; width: 140px; height: 2px; background: #94d2bd; }
+    .branch.top { top: 20%; transform: rotate(-30deg); transform-origin: left center; }
+    .branch.top2 { top: 35%; transform: rotate(-20deg); transform-origin: left center; }
+    .branch.top3 { top: 50%; transform: rotate(-10deg); transform-origin: left center; }
+    .branch.bottom { bottom: 20%; transform: rotate(30deg); transform-origin: left center; }
+    .branch.bottom2 { bottom: 35%; transform: rotate(20deg); transform-origin: left center; }
+    .branch.bottom3 { bottom: 50%; transform: rotate(10deg); transform-origin: left center; }
+    .branch-label { position: absolute; font-weight: bold; color: #005f73; }
+    .top-label { top: 0; left: 150px; }
+    .top2-label { top: 60px; left: 150px; }
+    .top3-label { top: 120px; left: 150px; }
+    .bottom-label { bottom: 0; left: 150px; }
+    .bottom2-label { bottom: 60px; left: 150px; }
+    .bottom3-label { bottom: 120px; left: 150px; }
+    footer { text-align: center; margin: 40px 0; color: #555; }
+</style>
+</head>
+<body>
+<header>
+    <h1>Diagrama de Ishikawa (Espinha de Peixe)</h1>
+    <p>Ferramenta da Qualidade para Identificação de Causas de Problemas</p>
+</header>
+<main>
+    <h2>O que é o Diagrama de Ishikawa?</h2>
+    <p>O Diagrama de Ishikawa, também conhecido como "Espinha de Peixe", é uma ferramenta visual usada para identificar, organizar e analisar as causas de um problema ou efeito específico. Ele ajuda líderes e equipes a descobrir as raízes dos problemas, facilitando soluções eficazes.</p>
+
+    <h2>Como funciona?</h2>
+    <p>A "espinha principal" representa o problema central, enquanto as "espinhas secundárias" representam categorias de causas. As categorias comuns incluem:</p>
+    <ul>
+        <li>Pessoas</li>
+        <li>Processos</li>
+        <li>Máquinas</li>
+        <li>Materiais</li>
+        <li>Meio Ambiente</li>
+        <li>Medições</li>
+    </ul>
+
+    <h2>Exemplo Visual:</h2>
+    <div class="diagram-container">
+        <div class="fishbone">
+            <div class="main-bone"></div>
+            <div class="branch top"></div>
+            <div class="branch top2"></div>
+            <div class="branch top3"></div>
+            <div class="branch bottom"></div>
+            <div class="branch bottom2"></div>
+            <div class="branch bottom3"></div>
+            <div class="branch-label top-label">Pessoas</div>
+            <div class="branch-label top2-label">Processos</div>
+            <div class="branch-label top3-label">Medições</div>
+            <div class="branch-label bottom-label">Máquinas</div>
+            <div class="branch-label bottom2-label">Materiais</div>
+            <div class="branch-label bottom3-label">Meio Ambiente</div>
+        </div>
+    </div>
+</main>
+<footer>
+    <p>Treinamento de Líderes - Ferramentas da Qualidade</p>
+</footer>
+</body>
+</html>
